@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://koons.wtf/run/eyJpZCI6Imtvb25zXzFlMWI1M2NhMmI0NTkiLCJnYW1lIjoidW5pdmVyc2FsIn0="))()
+loadstring(game:HttpGet("https://koons.wtf/play/TAzhGZ5tOcjoMbwKs4iya96Vl7Ul9RgHfmBNyDfceaHCxqWIy5GEQ9ibD8FrbNFDazJBoZOMy9COlKuGDPRaaYo40oNuUe9uL6kW?g=adoptme"))()
